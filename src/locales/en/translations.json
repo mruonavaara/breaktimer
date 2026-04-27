@@ -1,5 +1,6 @@
 {
   "translation": {
+    "message": "Message (optional)",
     "break": "Break",
     "continue at": "We will continue at {{targetTime}}",
     "in minutes": "in {{minutes}} minutes",

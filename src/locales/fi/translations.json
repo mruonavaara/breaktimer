@@ -1,5 +1,6 @@
 {
   "translation": {
+    "message": "Viesti (valinnainen)",
     "break": "Tauko",
     "continue at": "Jatketaan klo {{targetTime}}",
     "in minutes": "{{minutes}} minuutin kuluttua",
